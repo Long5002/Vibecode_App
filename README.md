@@ -52,6 +52,6 @@ ten-repo/
 ```
 
 ## 👨‍💻 Thông tin tác giả
-- **Họ và tên:** [Điền họ và tên sinh viên]
-- **Mã sinh viên:** [Điền MSSV]
-- **Lớp:** [Điền tên lớp]
+- **Họ và tên:** Nguyễn Việt Long
+- **Mã sinh viên:** K235480106047
+- **Lớp:** K59KTP
